@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <title>PetCare Veterinary Clinic — Care with Love</title>
+  <meta name="description" content="PetCare Veterinary Clinic — consultations, vaccinations, emergency services, and exams. Schedule online!">
+  <meta name="theme-color" content="#2f855a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+   :root{
+      --brand: #23694d;
+      --accent: #ff914d;
+      --muted: #5f6b78;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --radius: 12px;
+      --max-width: 1200px;
+      font-family: 'Inter', sans-serif;
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden>🐾</div>
+        <div>
+          <div style="font-weight:800">PetCare</div>
+          <div style="font-size:.85rem;color:rgba(255,255,255,0.9);margin-top:2px">Clínica Veterinária</div>
+        </div>
+      </div>
+
+      <nav aria-label="Menu principal">
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+        <ul id="mainNav">
+          <li><a href="#servicos">Services</a></li>
+          <li><a href="#sobre">About</a></li>
+          <li><a href="#depoimentos">Testimonials</a></li>
+          <li><a href="#contato">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex;gap:.75rem;align-items:center">
+        <a href="tel:+550000000000" class="muted" aria-label="Call the clinic">📞 (00) 1234-5678</a>
+        <a class="cta" href="#agendar">To schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="lead">
+        <h1 id="heroTitle">Taking care of your pet with affection and excellence</h1>
+        <p class="muted">Human service and technology to ensure the health of your best friend. Consultations, vaccinations, surgeries, and emergency care.</p>
+
+        <div class="services" aria-hidden>
+          <div class="service">
+            <h4>Routine consultations</h4>
+            <p class="muted">Complete clinical evaluation for dogs and cats.</p>
+          </div>
+          <div class="service">
+            <h4>Vaccination</h4>
+            <p class="muted">Vaccination schedule and personalized guidance.</p>
+          </div>
+          <div class="service">
+            <h4>Exams and Surgeries</h4>
+            <p class="muted">Imaging, laboratory and qualified surgical support.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:1rem;display:flex;gap:.75rem;flex-wrap:wrap">
+          <a class="btn" href="#agendar">Schedule online</a>
+          <a href="https://wa.me/550000000000" class="pill" target="_blank" rel="noopener">Open WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Appointment card -->
+      <aside class="appt" aria-labelledby="agendar">
+        <h3 id="agendar" style="margin:0 0 .6rem">Quick scheduling</h3>
+        <form id="formAppt" onsubmit="submitAppt(event)" novalidate>
+          <label for="nome">Name of person in charge</label>
+          <input id="nome" name="nome" class="field" placeholder="Ex: Maria Silva" required>
+
+          <label for="pet">Pet's name</label>
+          <input id="pet" name="pet" class="field" placeholder="Ex: Thor" required>
+
+          <label for="servico">Service</label>
+          <select id="servico" name="servico" class="field" required>
+            <option value="">Select</option>
+            <option>Consultation</option>
+            <option>Vaccination</option>
+            <option>Exam</option>
+            <option>Emergency</option>
+          </select>
+
+          <label for="data">Preferred date</label>
+          <input id="data" name="data" type="date" class="field">
+
+          <button type="submit" class="btn">Submit request</button>
+        </form>
+        <p id="formMsg" class="muted" style="margin-top:.6rem;font-size:.95rem"></p>
+      </aside>
+    </section>
+
+    <!-- About / team -->
+    <section id="sobre" aria-labelledby="sobreTitle">
+      <div class="grid-2">
+        <div>
+          <h2 id="sobreTitle">Quem somos</h2>
+          <p class="muted">A PetCare nasceu com a missão de oferecer atendimento veterinário de qualidade, com carinho e responsabilidade técnica. Nossa equipe é formada por médicos-veterinários especializados e uma equipe de suporte treinada para o bem-estar do seu pet.</p>
+
+          <h3 style="margin-top:1rem">Equipe</h3>
+          <div style="display:flex;gap:1rem;margin-top:.6rem;flex-wrap:wrap">
+            <div style="background:var(--card);padding: .6rem;border-radius:10px;min-width:160px">
+              <strong>Dr. João Pereira</strong>
+              <div class="muted">CRMV 12345 — Clínico geral</div>
+            </div>
+            <div style="background:var(--card);padding: .6rem;border-radius:10px;min-width:160px">
+              <strong>Dra. Ana Costa</strong>
+              <div class="muted">CRMV 67890 — Cirurgia</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Veterinária com cão" style="border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.06)">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services detail -->
+    <section id="servicos" aria-labelledby="servTitle">
+      <h2 id="servTitle">Nossos Serviços</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem">
+        <div class="service">
+          <h4>Consultas de Bem-Estar</h4>
+          <p class="muted">Check-ups, orientação nutricional e prevenção.</p>
+        </div>
+        <div class="service">
+          <h4>Vacinação</h4>
+          <p class="muted">Vacinas conforme calendário e atendimento para filhotes.</p>
+        </div>
+        <div class="service">
+          <h4>Urgência e Emergência</h4>
+          <p class="muted">Atendimento emergencial com suporte e cuidados intensivos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="depoimentos" aria-labelledby="testTitle">
+      <h2 id="testTitle">Depoimentos</h2>
+      <div class="testimonials" style="margin-top:1rem">
+        <div class="testimonial">
+          <strong>Mariana R.</strong>
+          <p class="muted">"Equipe muito atenciosa. Meu gato recebeu todo cuidado necessário — recomendo!"</p>
+        </div>
+        <div class="testimonial">
+          <strong>Carlos M.</strong>
+          <p class="muted">"Agendei pelo site com facilidade e fui atendido no horário combinado."</p>
+        </div>
+        <div class="testimonial">
+          <strong>Ana P.</strong>
+          <p class="muted">"Profissionalismo e carinho — melhor clínica na região."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / map -->
+    <section id="contato" aria-labelledby="contatoTitle">
+      <h2 id="contatoTitle">Contato</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:1rem;margin-top:1rem">
+        <div>
+          <p class="muted">📍 Rua dos Pets, 123 — Centro, Sua Cidade</p>
+          <p class="muted">📞 (00) 1234-5678</p>
+          <p class="muted">✉️ contato@clinicapetcare.com.br</p>
+
+          <h4 style="margin-top:1rem">Horário de funcionamento</h4>
+          <p class="muted">Seg — Sex: 8h — 19h<br> Sáb: 8h — 12h<br> Emergência: 24h</p>
+
+          <a class="pill" href="https://goo.gl/maps/" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+
+        <div style="background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.04)">
+          <h4>Fale conosco</h4>
+          <form onsubmit="contactSubmit(event)" id="contactForm" novalidate>
+            <input id="cName" class="field" placeholder="Seu nome" required>
+            <input id="cEmail" class="field" type="email" placeholder="seu@exemplo.com" required>
+            <textarea id="cMsg" class="field" rows="4" placeholder="Mensagem" required></textarea>
+            <button class="btn" type="submit">Enviar mensagem</button>
+            <p id="cMsgInfo" class="muted" style="margin-top:.6rem"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>PetCare — Clínica Veterinária</strong>
+        <p class="muted" style="margin-top:.4rem">CNPJ: 00.000.000/0000-00 • CRMV: 12345</p>
+      </div>
+      <div style="text-align:right">
+        <p class="muted">Siga-nos</p>
+        <div style="display:flex;gap:.5rem;justify-content:flex-end">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle?.addEventListener('click', ()=>{
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      if(mainNav.style.display === 'flex') mainNav.style.display = 'none';
+      else mainNav.style.display = 'flex';
+    });
+
+    // Simple appointment handling (demo) -> here you can integrate to back-end or email
+    function submitAppt(e){
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const pet = document.getElementById('pet').value.trim();
+      const servico = document.getElementById('servico').value;
+      const info = document.getElementById('formMsg');
+
+      if(!nome || !pet || !servico){
+        info.textContent = 'Por favor preencha nome, nome do pet e serviço.';
+        return;
+      }
+
+      // Simula envio: abrir link de whatsapp com formulário preenchido (opcional)
+      const whatsappNumber = '550000000000'; // ajuste para seu número
+      const text = encodeURIComponent(`Agendamento solicitado:\nResponsável: ${nome}\nPet: ${pet}\nServiço: ${servico}`);
+      window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
+      info.textContent = 'Pedido enviado — abrindo WhatsApp...';
+      document.getElementById('formAppt').reset();
+    }
+
+    // Contact form demo
+    function contactSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const email = document.getElementById('cEmail').value.trim();
+      const msg = document.getElementById('cMsg').value.trim();
+      const info = document.getElementById('cMsgInfo');
+      if(!name || !email || !msg){ info.textContent = 'Preencha todos os campos.'; return; }
+
+      // Simulação: criar mailto (ou integrar backend)
+      const subject = encodeURIComponent('Contato via site - PetCare');
+      const body = encodeURIComponent(`Nome: ${name}\nEmail: ${email}\nMensagem:\n${msg}`);
+      window.location.href = `mailto:contato@clinicapetcare.com.br?subject=${subject}&body=${body}`;
+      info.textContent = 'Abrindo seu cliente de email...';
+      document.getElementById('contactForm').reset();
+    }
+  </script>
+</body>
+</html>
