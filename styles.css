@@ -1,4 +1,4 @@
- /* ---------- Reset & base ---------- */
+
     *{box-sizing:border-box}
     html,body{height:100%}
     body{
@@ -16,7 +16,7 @@
 
     .container{max-width:var(--max-width);margin:0 auto;padding:1.25rem}
 
-    /* ---------- Header ---------- */
+    
     header{background:linear-gradient(90deg,var(--brand),#2bb673);color:white;padding:1rem 0;position:sticky;top:0;z-index:40;backdrop-filter:saturate(120%) blur(4px);}
     .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
     .brand{display:flex;align-items:center;gap:.75rem}
@@ -25,10 +25,10 @@
     nav a{color:white;font-weight:600}
     .cta{background:var(--accent);color:#1a202c;padding:.6rem .9rem;border-radius:10px;font-weight:700}
 
-    /* mobile nav */
+    
     .menu-toggle{display:none;background:transparent;border:0;color:white;font-weight:700}
 
-    /* ---------- Hero ---------- */
+    
     .hero{
       display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center;padding:3rem 0
     }
@@ -79,3 +79,4 @@
 
     /* small helpers */
     .pill{display:inline-block;background:var(--glass);padding:.25rem .6rem;border-radius:999px;font-weight:600}
+
